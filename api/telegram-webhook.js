@@ -10,7 +10,7 @@ const TELEGRAM_WEBHOOK_SECRET =
 
 const SUPABASE_URL =
   process.env.SUPABASE_URL ||
-  "https://nvtzjkxfefiosceegron.supabase.co";
+  "https://yzymbqkmpkkolselvfsd.supabase.co";
 
 const SUPABASE_SECRET_KEY =
   process.env.SUPABASE_SECRET_KEY;
